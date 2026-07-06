@@ -1,0 +1,8 @@
+.button:hover {
+-fx-cursor: hand;
+-fx-background-color: white;
+-fx-opacity: 0.8;
+-fx-border-radius: 12pt;
+    
+}
+

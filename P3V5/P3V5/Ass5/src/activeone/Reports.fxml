@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressIndicator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="600.0" prefWidth="700.0" spacing="20.0" style="-fx-padding: 30; -fx-background-color: HONEYDEW;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.ReportsController">
+    <children>
+        <Label style="-fx-font-size: 22; -fx-font-weight: bold;" text="Reports" />
+
+        <HBox alignment="CENTER_LEFT" spacing="15.0">
+            <children>
+                <ComboBox fx:id="reportTypeComboBox" prefWidth="220.0" promptText="Select Report Type" />
+                <Button fx:id="GenerateReportButtoun" onAction="#handleGenerateReport" prefHeight="30.0" prefWidth="140.0" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-cursor: hand;" text="Generate Report">
+                    <font><Font name="System Bold" size="12.0" /></font>
+                </Button>
+                <Button fx:id="CancelReportButtoun" onAction="#handleCancelReport" prefHeight="30.0" prefWidth="80.0" style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-cursor: hand;" text="Cancel">
+                    <font><Font name="System Bold" size="12.0" /></font>
+                </Button>
+                <ProgressIndicator fx:id="reportProgressIndicator" prefHeight="28.0" prefWidth="28.0" visible="false" />
+                <Label fx:id="reportStatusLabel" style="-fx-font-size: 11pt; -fx-text-fill: #555;" />
+            </children>
+            <VBox.margin><Insets bottom="-5.0" /></VBox.margin>
+        </HBox>
+
+        <TextArea fx:id="reportOutputArea" editable="false" prefHeight="380.0" VBox.vgrow="ALWAYS" wrapText="true" />
+
+        <HBox alignment="CENTER" spacing="10.0">
+            <children>
+                <Button fx:id="ReportBackButtoun" onAction="#handleBack" prefHeight="28.0" prefWidth="100.0" style="-fx-background-color: #95a5a6; -fx-text-fill: white; -fx-cursor: hand;" text="Back">
+                    <font><Font name="System Bold" size="12.0" /></font>
+                </Button>
+            </children>
+        </HBox>
+    </children>
+    <padding><Insets bottom="8.0" /></padding>
+</VBox>

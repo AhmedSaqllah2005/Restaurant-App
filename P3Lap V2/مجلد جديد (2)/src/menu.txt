@@ -1,0 +1,5 @@
+1,pizza,Food,12.0
+2,Burger,Food,20.0
+3,BLUE,Drink,2.0
+4,Shawerma,Food,22.0
+5,Colla,Drink,2.0
