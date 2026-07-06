@@ -1,2 +1,3 @@
-pr3V4/مجلد جديد (2)/Ass4/dist/
-nbproject/private/
+**/dist/
+**/build/
+**/nbproject/private/
